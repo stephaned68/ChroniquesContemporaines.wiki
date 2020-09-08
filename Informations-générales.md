@@ -11,5 +11,5 @@ Chaque champs correspond à un nom d'attribut qui peut être utilisé dans une m
 * Type : Type de fiche (@{type_personnage})  
   Ce champ peut prendre les valeurs :  
   * [[PJ|Fiche-de-pj]] : Pour une fiche de personnage
-  * PNJ : Pour une fiche de PNJ
-  * Véhicule : Pour une fiche de Véhicule
+  * [[PNJ|Fiche-de-pnj]] : Pour une fiche de PNJ
+  * [[Véhicule|Fiche-vehicule]] : Pour une fiche de Véhicule
