@@ -6,12 +6,52 @@ L'onglet **Caractéristiques** de la fiche de PJ permet d'indiquer les attributs
 
 ![](https://i.imgur.com/6xepse2.png)
 
+*Chaque caractéristique possède une abréviation utilisée dans le nommage des attributs qui lui sont liés : FOR, DEX, CON, INT, PER, CHA*  
+
 Les six caractéristiques comportent : 
 * Un bouton permettant de réaliser un jet (%{jet_xxx})
 * Un sélecteur pour le type de jet réalisé (normal, supérieur/héroïque, supérieur+héroïque) (@{XXX_SUP})
 * La valeur de la caractéristique (@{FORCE}, @{DEXTERITE}, @{CONSTITUTION}, @{INTELLIGENCE}, @{PERCEPTION}, @{CHARISME})
 * Le **Mod**ificateur associé calculé automatiquement (@{XXX})
-* Un **Bonus** lié généralement à une capacité spéciale (@{XXX_BONUS})
+* Un éventuel bonus/malus procuré par une ou plusieurs capacités spéciales ou par une condition préjudiciable (@{XXX_BONUS})
 * Le score de **Test** calculé automatiquement par la somme des deux valeurs précédentes (@{XXX_TEST}). C'est ce bonus qui est ajouté au jet de dé lorsqu'on presse le bouton.  
 
-*Chaque caractéristique possède une abréviation utilisée dans le nommage des attributs qui lui sont liés : FOR, DEX, CON, INT, PER, CHA*
+### Combat
+
+![](https://i.imgur.com/Q0RFNKr.png)
+
+L'aspect de cette section peut varier en fonction des options de base spécifiées dans l'onglet [[Configuration|PJ-Configuration]]
+
+*Chaque score d'attaque possède une abréviation utilisée dans le nommage des attributs qui lui sont liés : CAC (Attaque au Contact), TIR (Attaque à Distance), MEN (Attaque Mentale), MAG (Attaque Magique), PIL (Pilotage - pour CO Bitume)*  
+
+Les différentes attaques comportent :  
+* Un bouton permettant de réaliser un jet
+* Le score de base de l'attaque (@{ATKXXX_BASE})
+* Le modificateur de caractéristique utilisé dans ce type d'attaque (@{ATKXXX_CARAC})
+* Un éventuel bonus/malus procuré par une ou plusieurs capacités spéciales ou par une condition préjudiciable (@{ATKXXX_DIV})
+* Le score d'attaque final, calculé automatiquement par la somme des trois précédents (@{ATKXXX})  
+
+La ligne Initiative comporte :  
+* Un bouton permettant de réaliser un jet (%{jet_init})
+* Un bouton permettant de réduire le score d'initiatibe (%{next_init}), utilisé en univers Cyberpunk uniquement
+* Le score de base de l'Initiative (@{INIT_CARAC})
+* Un éventuel bonus/malus procuré par une ou plusieurs capacités spéciales ou par une condition préjudiciable (@{INIT_DIV})
+* Le score d'Initiative final, calculé automatiquement par la somme des deux précédents (@{INIT})  
+
+### Vitalité
+
+L'aspect de cette section peut varier en fonction des options de base spécifiées dans l'onglet [[Configuration|PJ-Configuration]]
+
+![](https://i.imgur.com/QuqDVRF.png)
+
+* Dé de Vie (@{DV}) : L'intitule DV est cliquable et permet de faire progresser les Points de Vie lors d'un gain de niveau
+* Points de Vie courants et maximum (@{PV|max})
+* Dommages Temporaires (@{DMTEMP})
+* Blessure Grave (@{SEUILBG)}
+* Points de Récupération courants et maximum (@{PR|max}) : le bouton PR (%{jet_pr}) permet de lancer un jet de récupération dans le chat
+* Points de Chance courants et maximum (@{PC|max}) : En fonction de l'univers de jeu sélectionner dans l'onglet [[Configuration|PJ-Configuration]], le nom de cette zone peut varier (Chance, Choc, Cash, Style). Le bouton PC (%jet_pc}) permet d'afficher dans le chat les conséquences de la dépense d'un tel point.
+* Points de Mana courants et maximum (@{PM|max})
+
+### Défense
+
+![](https://i.imgur.com/bxbCoaz.png)
