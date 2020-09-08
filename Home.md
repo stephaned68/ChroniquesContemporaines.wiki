@@ -1,1 +1,1 @@
-Welcome to the ChroniquesContemporaines wiki!
+Bienvenue sur le wiki de la feuille de personnage Chroniques Oubliées Contemporains
