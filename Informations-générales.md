@@ -10,6 +10,6 @@ Chaque champs correspond à un nom d'attribut qui peut être utilisé dans une m
 * Sexe, Âge, Taille, Poids : Caractéristiques physiques (@{SEXE}, @{AGE}, @{TAILLE}, @{POIDS})
 * Type : Type de fiche (@{type_personnage})  
   Ce champ peut prendre les valeurs :  
-  * PJ : Pour une fiche de personnage
+  * [[PJ|Fiche-de-pj]] : Pour une fiche de personnage
   * PNJ : Pour une fiche de PNJ
   * Véhicule : Pour une fiche de Véhicule
