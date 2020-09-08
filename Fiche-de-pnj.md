@@ -1,4 +1,4 @@
-La fiche de PNJ comporte quatre onglets :  
+La fiche de PNJ comporte deux onglets :  
 
 ![Tabs](https://i.imgur.com/1f2k6hw.png)
 
