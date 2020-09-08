@@ -45,13 +45,37 @@ L'aspect de cette section peut varier en fonction des options de base spécifié
 ![](https://i.imgur.com/QuqDVRF.png)
 
 * Dé de Vie (@{DV}) : L'intitule DV est cliquable et permet de faire progresser les Points de Vie lors d'un gain de niveau
-* Points de Vie courants et maximum (@{PV|max})
+* Points de Vie : valeurs courante et maximum (@{PV|max})
 * Dommages Temporaires (@{DMTEMP})
 * Blessure Grave (@{SEUILBG)}
-* Points de Récupération courants et maximum (@{PR|max}) : le bouton PR (%{jet_pr}) permet de lancer un jet de récupération dans le chat
-* Points de Chance courants et maximum (@{PC|max}) : En fonction de l'univers de jeu sélectionner dans l'onglet [[Configuration|PJ-Configuration]], le nom de cette zone peut varier (Chance, Choc, Cash, Style). Le bouton PC (%jet_pc}) permet d'afficher dans le chat les conséquences de la dépense d'un tel point.
-* Points de Mana courants et maximum (@{PM|max})
+* Points de Récupération : valeurs courante et maximum (@{PR|max})
+  * Le bouton PR (%{jet_pr}) permet de lancer un jet de récupération dans le chat
+* Points de Chance : valeurs courante et maximum (@{PC|max})
+  * En fonction de l'univers de jeu sélectionné dans l'onglet [[Configuration|PJ-Configuration]], le nom de cette zone peut varier (Chance, Choc, Cash, Style)
+  * Le bouton PC (%jet_pc}) permet d'afficher dans le chat les conséquences de la dépense d'un tel point
+* Points de Mana  valeurs courante et maximum (@{PM|max})
 
 ### Défense
 
 ![](https://i.imgur.com/bxbCoaz.png)
+
+La valeur totale (@{DEF}) est calculée par la somme des différentes valeurs énumérées dans cette section : 
+* 10 (valeur de base)  
+* Armure (@{DEFARMURE}) : Bonus de protection apporté par l'armure
+* Armure portée (@{DEFARMUREON}) : Selon l'état de cette case, le bonus de protection de l'armure est compté ou non dans le calcul de la DEFense
+* Bonus de DEXtérité (@{DEFCAR})
+* Un éventuel bonus/malus procuré par une ou plusieurs capacités spéciales ou par une condition préjudiciable ({@DEFDIV})
+* Action défensive choisie pour le round de combat en cours (@{DEFACT})  
+
+La case armure portée permet également d'appliquer le malus d'armure (@{DEFARMUREMALUS}) ou pas aux jets de DEX et d'Initiative
+
+Le champ RD (@{RDS}) permet de rentrer les différentes valeurs de Réduction de Dommages dont bénéficie le personnage
+
+### Etats préjudiciables 
+
+![](https://i.imgur.com/FIYTi3U.png)
+
+Cette section permet d'influer sur les possibilité d'action du personnage :  
+* Les options Normal et Affaibli (@{ETATDE}) modifient tous les jets de dés de la fiche (lancer d20 ou d12)
+* L'option Poisse (@{POISSE}) modifie également tous les jets de dés (lancer deux d20 et prendre le moins élevé)
+* Cliquer sur un état préjudiciable pour l'activer ou le désactiver, les malus correspondants sont automatiquement appliqués aux divers attributs du personnage
