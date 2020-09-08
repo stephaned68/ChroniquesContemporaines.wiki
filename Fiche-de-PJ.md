@@ -1,4 +1,4 @@
-La fiche de personnage COC comporte quatre onglets :  
+La fiche de PJ comporte quatre onglets :  
 
 ![Tabs](https://i.imgur.com/F7PuanW.png)
 
