@@ -79,3 +79,43 @@ Cette section permet d'influer sur les possibilité d'action du personnage :
 * Les options Normal et Affaibli (@{ETATDE}) modifient tous les jets de dés de la fiche (lancer d20 ou d12)
 * L'option Poisse (@{POISSE}) modifie également tous les jets de dés (lancer deux d20 et prendre le moins élevé)
 * Cliquer sur un état préjudiciable pour l'activer ou le désactiver, les malus correspondants sont automatiquement appliqués aux divers attributs du personnage
+
+### Armes / Attaques
+
+![](https://i.imgur.com/OCSws5a.png)
+
+Cette section est une liste répétable d'attaques (armes, sorts) comportant pour chaque entrée les champs suivants :  
+* Un bouton de jet d'attaque (%{repeating_armes_xxx_pjatk}) 
+* Le nom de l'arme (@{repeating_armes_xxx_armenom}) 
+* Une case permettant d'indiquer si cette attaque fait l'objet d'un jet pour toucher (@{repeating_armes_xxx_armeatt}) 
+* Le score d'attaque à utiliser (@{repeating_armes_xxx_armeatk}) 
+* Un éventuel bonus permanent conféré par une capacité spéciale (@{repeating_armes_xxx_armeatkdiv}) 
+* La seuil de réussite critique de l'attaque (@{repeating_armes_xxx_armecrit}) 
+* Une case permettant d'indiquer si cette attaque fait l'objet d'un jet de dommages (@{repeating_armes_xxx_armedmg}) 
+* Le nombre de dés de dommages de l'arme (@{repeating_armes_xxx_armedmnbde}) 
+* Le type (nombre de faces) du dé de dommages (@{repeating_armes_xxx_armedmde}) 
+* Le bonus de caractéristique à appliquer aux dommages, s'il y a lieu (@{repeating_armes_xxx_armedmcar}) 
+* Un éventuel bonus permanent conféré par une capacité spéciale (@{repeating_armes_xxx_armedmdiv}) 
+* La portée optimale de l'arme (@{repeating_armes_xxx_armeportee}) 
+* Un effet spécial propre à l'arme ou l'attaque (@{repeating_armes_xxx_armespec}) 
+* Une case permettant d'indiquer si cette attaque n'est possible qu'en action limitée (@{repeating_armes_xxx_armelim}) 
+* Le nom spécifique de ce jet d'attaque (@{repeating_armes_xxx_armejetn}) 
+  * Ce nom d'attaque remplace le nom de l'arme
+* Le type de jet de dé (@{repeating_armes_xxx_armejetd}) 
+  * Normal (d20), Risque (d12), Handicap (pire de deux d20), Expert (meilleur de deux d20)
+* Le seuil d'incident de tir (@{repeating_armes_xxx_armeinct}) 
+* Le type de dommages de l'arme (@{repeating_armes_xxx_armedmtype}) 
+* Une option de relance du ou des dés de dommages (@{repeating_armes_xxx_armedmrel}) 
+  * Il est possible de ne relancer les dés de DM qu'une seule fois, ou autant de fois que nécessaire pour ne plus avoir de résultat trop faible
+* La valeur de dé déclenchant la relance du dé (@{repeating_armes_xxx_armedmvrel}) 
+* Un deuxième dé de dommage, s'il y a lieu (@{repeating_armes_xxx_armedm2_de}) 
+* Le type de dommages secondaires de l'arme (@{repeating_armes_xxx_armedm2_desc}) 
+
+### Modificateurs d'Attaque et de Dommages
+
+Ces deux sections sont des listes répétables de modificateurs circonstanciels pouvant ou pas s'appliquer à certaines attaques.  
+Le joueur doit cocher les cases correspondantes aux modificateurs à appliquer pour une attaque donnée avant d'effectuer le jet.  
+Chaque entrée comporte les champs suivants : 
+* Une case à cocher permettant d'activer ou désactiver le modificateur (@{repeating_modatk_xxx_modatkon} ou @{repeating_modatk_xxx_moddmon} )
+* La description du modificateur (@{repeating_modatk_xxx_modatknom} ou (@{repeating_modatk_xxx_moddmnom}))
+* La valeur à appliquer au jet d'attaque ou de dommages (@{repeating_modatk_xxx_modatkval} ou (@{repeating_modatk_xxx_moddmval}))
