@@ -1,4 +1,4 @@
-Bienvenue sur le wiki de la feuille de personnage Chroniques Oubliées Contemporain
+Bienvenue sur le wiki de la feuille de personnage [[Chroniques Oubliées Contemporain|Informations-générales]]
 
-[[![COC V3.6](https://i.imgur.com/ioHRZoj.png)|Informations-générales]]
+![COC V3.6](https://i.imgur.com/ioHRZoj.png)
 
