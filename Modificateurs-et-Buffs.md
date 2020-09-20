@@ -20,7 +20,7 @@ ex : _(Malingre)_ FOR : **-1**
 - Elles peuvent être une référence à un attribut  
 ex : _(Vue perçante)_ ATD : **+[PER]** pour utiliser le mod. de PERception comme buff
 - Elles peuvent être une référence à un rang dans une voie
-  - Soit en utilisant les attributs RANGVOIEx  
+  - Soit en utilisant les attributs RANG\_VOIEx  
 ex : _(Pilote émérite)_ PIL : **+[RANG_VOIE1]**
   - Soit en utilisant le nom de la voie tel qu'il a été entré dans l'onglet Capacités  
 ex : _(Pilote émérite)_ PIL : **[rang Pilotage]** pour un bonus de +1 par rang dans la voie  
