@@ -118,4 +118,4 @@ Le joueur doit cocher les cases correspondantes aux modificateurs à appliquer p
 Chaque entrée comporte les champs suivants : 
 * Une case à cocher permettant d'activer ou désactiver le modificateur (@{repeating_modatk_xxx_modatkon} ou @{repeating_modatk_xxx_moddmon} )
 * La description du modificateur (@{repeating_modatk_xxx_modatknom} ou (@{repeating_modatk_xxx_moddmnom}))
-* La valeur à appliquer au jet d'attaque ou de dommages (@{repeating_modatk_xxx_modatkval} ou (@{repeating_modatk_xxx_moddmval}))
+* La valeur à appliquer au jet d'attaque ou de dommages (@{repeating_modatk_xxx_modatkval} ou (@{repeating_modatk_xxx_moddmval})). Cette valeur doit être indiquée en respectant le format standard des [[modificateurs et buffs|Modificateurs-et-Buffs]].
