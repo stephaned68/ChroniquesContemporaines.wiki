@@ -1,3 +1,3 @@
 
 ***
-_Chroniques Oubliées Contemporain - Version 3.6_
+_Chroniques Oubliées Contemporain - Version 3.7_
