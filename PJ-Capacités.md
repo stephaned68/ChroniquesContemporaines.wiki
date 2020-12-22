@@ -52,6 +52,8 @@ Cette section est une liste répétable de buffs/debuffs (bonus/malus) permanent
 
 * Une case pour activer ou désactiver la prise en compte du buff (@{repeating_buffs_xxx_buffon}) 
 * Un champ pour le nom du buff (@{repeating_buffs_xxx_buffnom}) 
-* Un champ pour les attributs modifiés par le buff (@{repeating_buffs_xxx_buffmods}). Cette valeur doit être indiquée en respectant le format standard des (modificateurs et buffs)[Modificateurs-et-Buffs].
+* Un champ pour les attributs modifiés par le buff (@{repeating_buffs_xxx_buffmods}). Cette valeur doit être indiquée en respectant le format standard des [[modificateurs et buffs|Modificateurs-et-Buffs]]
 
 ![](https://i.imgur.com/WId0TNK.png)
+
+Cette section non modifiable permet de récapituler les différents buffs s'appliquant aux différents attributs, avec le total de ces buffs
