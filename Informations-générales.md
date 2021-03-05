@@ -3,7 +3,9 @@ La partie supérieure de la fiche de personnage permet de renseigner quelques in
 ![Top](https://i.imgur.com/5EHzzJP.png)
 
 Chaque champs correspond à un nom d'attribut qui peut être utilisé dans une macro à l'aide de la syntaxe @{nom_attribut}
+
 Les intitulés de ces champs varient selon le setting sélectionné sur l'onglet [Configuration](PJ-Configuration)
+
 * Nom : Nom du personnage (@{character_name}) 
 * Profil : Profil / Classe du personnage (@{PROFIL})
 * Famille : Famille de profil (@{FAMILLE})
