@@ -119,4 +119,4 @@ Chaque entrée comporte les champs suivants :
 * Une case à cocher permettant d'activer ou désactiver le modificateur (@{repeating_modatk_xxx_modatkon} ou @{repeating_modatk_xxx_moddmon} )
 * La description du modificateur (@{repeating_modatk_xxx_modatknom} ou (@{repeating_modatk_xxx_moddmnom}))
 * La valeur à appliquer au jet d'attaque ou de dommages (@{repeating_modatk_xxx_modatkval} ou (@{repeating_modatk_xxx_moddmval})).  
-Cette valeur doit être indiquée en respectant le format standard des [[modificateurs et buffs|Modificateurs-et-Buffs]].
+Cette valeur doit être indiquée en respectant le format standard des [[modificateurs et buffs|Modificateurs-et-Buffs]]. Pour les modificateurs de dommages sous forme de jets de dés, indiquer simplement le nombre et le type de dés à lancer (ex : +1d4, +2d6)
